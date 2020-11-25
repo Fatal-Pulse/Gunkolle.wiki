@@ -7,6 +7,10 @@ SC_2_1_EX - Box farm.
 
 Echelon1: gunboat echelon
 
-example:
+No need to zoom out of map, but must move missions to the left most side, enter once and exit
+
+![nice](https://i.imgur.com/OXgshSK.png)
+
+example echelon:
 
 ![nice](https://i.imgur.com/v6TmDhT.png)
