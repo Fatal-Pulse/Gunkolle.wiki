@@ -5,6 +5,8 @@ Wiki for regular maps https://github.com/Dustio/Gunkolle/wiki
 
 SC_2_1_EX - Box farm.
 
+Corpse drag off
+
 Echelon1: gunboat echelon
 
 No need to zoom out of map, but must move missions to the left most side, enter once and exit
