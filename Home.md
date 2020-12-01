@@ -3,7 +3,7 @@ Wiki for regular maps https://github.com/Dustio/Gunkolle/wiki
 
 # Event Maps
 
-SC_2_1_EX - Box farm.
+SC_2_2_EX - Box farm.
 
 Corpse drag off
 
